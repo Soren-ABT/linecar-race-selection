@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<projectSpec>
+    <project title="LineCarG3507" name="LineCarG3507" configurations="Debug" toolChain="TICLANG"
+        device="MSPM0G3507" connection="TIXDS110_Connection.xml"
+        ignoreDefaultDeviceSettings="false" ignoreDefaultCCSSettings="true" products="MSPM0-SDK"
+        compilerBuildOptions="-I${PROJECT_ROOT} -D__MSPM0G3507__ -DLINECAR_MSPM0 -DLINECAR_10CH_4IN
+            -I${COM_TI_MSPM0_SDK_INSTALL_DIR}/source -I${COM_TI_MSPM0_SDK_INSTALL_DIR}/source/third_party/CMSIS/Core/Include
+            -mcpu=cortex-m0plus -march=thumbv6m -mthumb -mfloat-abi=soft -std=c99 -O2 -gdwarf-3 -Wall"
+        linkerBuildOptions="-l${COM_TI_MSPM0_SDK_INSTALL_DIR}/source/ti/driverlib/lib/ticlang/m0p/mspm0g1x0x_g3x0x/driverlib.a
+            -Wl,--rom_model -Wl,--warn_sections -Wl,--stack_size=2048 -L${CG_TOOL_ROOT}/lib -llibc.a"
+        description="Ten-channel line follower for the MSPM0G3507SPTR minimum system">
+        <file path="MspBoard.c" action="copy"/>
+        <file path="MspBoard.h" action="copy"/>
+        <file path="../shared/Car.c" action="copy"/>
+        <file path="../shared/Car.h" action="copy"/>
+        <file path="../shared/CarConfig.h" action="copy"/>
+        <file path="../shared/CarPlatform.h" action="copy"/>
+        <file path="../shared/main.c" action="copy"/>
+        <file path="../shared/LineTracker.c" action="copy"/>
+        <file path="../shared/LineTracker.h" action="copy"/>
+        <file path="../shared/HRace.c" action="copy"/>
+        <file path="../shared/HRace.h" action="copy"/>
+        <file path="../shared/HNav.c" action="copy"/>
+        <file path="../shared/HNav.h" action="copy"/>
+        <file path="../shared/Mpu6050.c" action="copy"/>
+        <file path="../shared/Mpu6050.h" action="copy"/>
+        <file path="../shared/MpuBus.c" action="copy"/>
+        <file path="../shared/MpuBus.h" action="copy"/>
+        <file path="../shared/Grayscale.h" action="copy"/>
+        <file path="../shared/WheelDrive.h" action="copy"/>
+        <file path="../shared/WheelEncoder.h" action="copy"/>
+        <file path="../shared/PID.c" action="copy"/>
+        <file path="../shared/PID.h" action="copy"/>
+        <file path="../shared/Serial.c" action="copy"/>
+        <file path="../shared/Serial.h" action="copy"/>
+    </project>
+</projectSpec>
