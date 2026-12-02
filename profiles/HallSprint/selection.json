@@ -1,0 +1,31 @@
+{
+  "candidate": "hall-sprint/S07",
+  "base": "V008-real-time-navigation.zip plus D05 navigation",
+  "development_seeds": [
+    [
+      1400,
+      1455
+    ],
+    [
+      1600,
+      1639
+    ]
+  ],
+  "criterion": "Maximum valid Hall-only H4 <=35s across 96 development cars (56). Ties by completion rate.",
+  "selected_before_testing": true,
+  "confirmatory_seed": 26000,
+  "vehicles": 128,
+  "scenario": "H4 1000-permille, mixed population, field disturbances, 132 mm wheel separation, union footprint, six practice runs",
+  "comparators": [
+    "competition-final/F00 (V008)",
+    "race-selection/D05 (V009)"
+  ],
+  "source_sha256": {
+    "shared/Car.c": "b0a3e4e95b873eae196ee3ee3f1ec96309e499cc99b4a798e9d2ffc22160fe6a",
+    "shared/HNav.c": "9ca9ef57ba423063da3aa669b21f91581b21a0aa1bbd46825679290281871d20",
+    "shared/HNav.h": "a5084518969cb63ad5bdfc9f9b4aa1e4ad2e67f2af034db3e7e7c9eb9d47f1a8",
+    "shared/HRace.c": "58735bc7c633e89e1d5109bc687c43b05cc081b9fd751d23c41af14d94b5d803",
+    "shared/HRace.h": "663e279185be935177fe0c796ab7367e36a3c43a9863d9887d67c808282e9173"
+  },
+  "overlay_sha256": "30e3431c3ba570b0c15f8dab95a7516a9f39c1e42bfb43c1a077cc2f4fbe001c"
+}
